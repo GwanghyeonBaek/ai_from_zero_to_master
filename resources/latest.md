@@ -1,10 +1,12 @@
 # Latest Learning Resources
 
-Updated: 2026-11-28 10:20 UTC
+Updated: 2026-11-29 10:18 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [How to Test LLM State Tracking With a StateBench-Style Deployment Log](https://towardsdatascience.com/how-to-test-llm-state-tracking-with-a-statebench-style-deployment-log/)
+  - <p>Nine promotion histories, a Python replay, and a four-variant prompt with an UNKNOWN option show whether a release assistant tracks state or just reads the last line.</p> <p>...
 - [Speculative Decoding Makes Tool Calls Faster. Agents Need a Cache.](https://towardsdatascience.com/speculative-decoding-makes-tool-calls-faster-agents-need-a-cache/)
   - <p>Benchmarks with Qwen3 and Llama on llama.cpp show a draft model sped up code, JSON, and tool calls up to 1.7x, while uncached agent loops ran 6% slower.</p> <p>The post <a hr...
 - [Code Mode vs. Tool Calling Benchmarks Find a 16-Tool Crossover](https://towardsdatascience.com/code-mode-vs-tool-calling-benchmarks-find-a-16-tool-crossover/)
@@ -13,11 +15,18 @@ Updated: 2026-11-28 10:20 UTC
   - <p>Consultants gained 49 points on coding with AI, while apprentices also gained comprehension — which is why assisted work and expertise need separate names.</p> <p>The post <a...
 - [Shuffle the Questions to Catch an LLM That Memorized Its Benchmark](https://towardsdatascience.com/shuffle-the-questions-to-catch-an-llm-that-memorized-its-benchmark/)
   - <p>Two short Python functions and a free Colab GPU score a model in about half an hour; a z above 3 merits a look, while a near-zero score is more of a shrug.</p> <p>The post <a...
-- [How to Map USGS Earthquake Data from 2015 to 2025 in Python](https://towardsdatascience.com/how-to-map-usgs-earthquake-data-from-2015-to-2025-in-python/)
-  - <p>A project that pulls M2.5+ events from the USGS API, cleans them in Pandas, and maps, clusters, and flags anomalies with Cartopy, Folium, and DBSCAN.</p> <p>The post <a href=...
 
 ## KDnuggets (data-analysis)
-- (No recent entries found)
+- [Blending Unsupervised Clustering Tasks with Scikit-LLM](https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm)
+  - A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.
+- [10 GitHub Repositories to Master AI Decision Models](https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models)
+  - Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.
+- [How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work](https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work)
+  - The skills that keep you irreplaceable when AI handles the boilerplate.
+- [Top 5 Open-Source Alternatives to OpenAI Dots](https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots)
+  - Explore top open-source alternatives to OpenAI Dots for building always-on AI agents with persistent memory, task automation, custom skills, and local deployment.
+- [Vibe Coding for Business Analytics: Custom CRM Dashboards, Reporting Apps, and AI Agents](https://www.kdnuggets.com/2026/11/vibe-coding-for-business-analytics-custom-crm-dashboards-reporting-apps-and-ai-agents)
+  - Discover how Alaio Vibecode, an AI app builder for Bitrix24, helps teams create custom CRM analytics dashboards, reporting tools, lead scoring apps, and AI agents.
 
 ## OpenAI News (ai)
 - [GPT-6 models demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
