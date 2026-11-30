@@ -1,6 +1,6 @@
 # Latest Learning Resources
 
-Updated: 2026-11-29 10:18 UTC
+Updated: 2026-11-30 11:30 UTC
 
 자동 수집된 최신 자료입니다.
 
@@ -52,8 +52,8 @@ Updated: 2026-11-29 10:18 UTC
   - <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp" />The Google Gemini app now supports lowe...
 
 ## Hugging Face Blog (llm)
+- [Edge AI in wonderland](https://huggingface.co/blog/Arm/edge-ai-in-wonderland)
 - [Taking Trainium3 to the Track: Generating Videos with LTX-2.5](https://huggingface.co/blog/video-trainium3)
 - [Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)
 - [Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)
 - [Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems](https://huggingface.co/blog/training-swarms)
-- [Where scientists draw the line on AI agents](https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents)
