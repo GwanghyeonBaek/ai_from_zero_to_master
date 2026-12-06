@@ -1,22 +1,24 @@
 # Latest Learning Resources
 
-Updated: 2026-12-05 10:38 UTC
+Updated: 2026-12-06 10:18 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases](https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/)
+  - <p>An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.</p> <p>The post <a hr...
+- [Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line](https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/)
+  - <p>Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit.</p> <p>The post <a href="...
 - [Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/)
   - <p>Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.</p> <p>The post <a href="...
 - [QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts](https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/)
   - <p>How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.</p> <p>The post <a href="http...
 - [The Quantum Computing Stack, Explained](https://towardsdatascience.com/the-quantum-computing-stack-explained/)
   - <p>A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.</p> <p>The post <a href="https:/...
-- [AI Agent Memory Explained: Trimming vs. Summarization With the OpenAI API](https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/)
-  - <p>Part 1: How AI agents keep track of a conversation and what to do when it gets too long, with hands-on Python code</p> <p>The post <a href="https://towardsdatascience.com/ai-...
-- [Bayesian VECM for Long-Term Brand Effects, Explained and Stress-Tested](https://towardsdatascience.com/bayesian-vecm-for-long-term-brand-effects-explained-and-stress-tested/)
-  - <p>The model ties awareness and consideration to base sales, and simulations also test data length, effect size, and which MMM baseline to feed it.</p> <p>The post <a href="http...
 
 ## KDnuggets (data-analysis)
+- [12 Python Libraries You Need to Try by Year End](https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end)
+  - Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, ...
 - [Forget LLMs: Next-Concept Modeling Could Change AI Forever](https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever)
   - Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inferenc...
 - [5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama](https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows)
@@ -25,10 +27,10 @@ Updated: 2026-12-05 10:38 UTC
   - Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.
 - [10 AI DevTools You’ll Wish You Discovered Earlier](https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier)
   - Your favorite coding agent can do so much more with these 10 tools.
-- [Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction](https://www.kdnuggets.com/a-guide-to-conformal-prediction)
-  - A practical, distribution-free way to make any model report its own uncertainty.
 
 ## OpenAI News (ai)
+- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)
+  - OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.
 - [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
   - Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.
 - [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex)
@@ -37,8 +39,6 @@ Updated: 2026-12-05 10:38 UTC
   - We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
   - NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
-- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury)
-  - Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.
 
 ## Google AI Blog (ai)
 - [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)
