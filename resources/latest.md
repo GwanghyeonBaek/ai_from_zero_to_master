@@ -1,20 +1,20 @@
 # Latest Learning Resources
 
-Updated: 2026-12-06 10:18 UTC
+Updated: 2026-12-07 11:29 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Co-Locate LLM Inference and Training on Shared GPUs with NVIDIA MPS](https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/)
+  - <p>Memory caps and client priorities let Qwen3.8-27B run beside a ViT training job on four L40S GPUs: 1.8× slower first tokens, 12.9% less training throughput.</p> <p>The post <...
+- [A Practitioner's Guide to 6 Enterprise AI Architecture Patterns](https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/)
+  - <p>Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.</p> <p>The post <a href="https://to...
 - [Why Softmax Classifiers Never Say "None" Until You Train on No-Answer Cases](https://towardsdatascience.com/why-softmax-classifiers-never-say-none-until-you-train-on-no-answer-cases/)
   - <p>An ablation on 7,537 cases shows a plain softmax with a threshold falls to 61% right decisions, while models trained on no-answer cases reach about 69%.</p> <p>The post <a hr...
 - [Why Robust PCA Needs More Than Covariance: A 0.25° Error Flips the Line](https://towardsdatascience.com/why-robust-pca-needs-more-than-covariance-a-025-error-flips-the-line/)
   - <p>Using a 2026 arXiv paper on infinity-Wasserstein PCA, two sensor batches show mean absolute distance, not just variance, decides the worst-case fit.</p> <p>The post <a href="...
 - [Build a PDF Chatbot for Your Website with Gradio and Hugging Face ZeroGPU](https://towardsdatascience.com/build-a-pdf-chatbot-for-your-website-with-gradio-and-hugging-face-zerogpu/)
   - <p>Retrieval-augmented generation with MiniLM embeddings and no vector database answers visitor questions about hours and services from a business PDF.</p> <p>The post <a href="...
-- [QLoRA Fine-Tuning on One RTX 4090 Doubled Qwen's Working Blender Scripts](https://towardsdatascience.com/qlora-fine-tuning-on-one-rtx-4090-doubled-qwens-working-blender-scripts/)
-  - <p>How QLoRA, gradient checkpointing, and loss chunking fit a 27B fine-tune into 24 GiB, trained overnight on 2,000 Sonnet-written diorama scripts.</p> <p>The post <a href="http...
-- [The Quantum Computing Stack, Explained](https://towardsdatascience.com/the-quantum-computing-stack-explained/)
-  - <p>A layer-by-layer map from competing qubit hardware to algorithmic primitives and transpilation, with the skills and players each layer needs.</p> <p>The post <a href="https:/...
 
 ## KDnuggets (data-analysis)
 - [12 Python Libraries You Need to Try by Year End](https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end)
