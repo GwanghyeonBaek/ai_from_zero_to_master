@@ -1,10 +1,12 @@
 # Latest Learning Resources
 
-Updated: 2026-12-11 18:05 UTC
+Updated: 2026-12-12 16:51 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/)
+  - <p>Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.</p> <p>The post <a href="https://...
 - [DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested](https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/)
   - <p>A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files.</p> <p>The post <a h...
 - [I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/)
@@ -13,10 +15,10 @@ Updated: 2026-12-11 18:05 UTC
   - <p>Using Sentinel-2, four Landsat satellites, and MNDWI, a 36-year count finds about 150 hectares built on water, more than half of it the Coastal Road.</p> <p>The post <a href=...
 - [AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them](https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/)
   - <p>Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.</p> <p>The post <a href="https:...
-- [How to Deploy a Docker Data Science App on AWS Fargate](https://towardsdatascience.com/how-to-deploy-a-docker-data-science-app-on-aws-fargate/)
-  - <p>Deploying Data Science Tools, Part 2: A stock-cutting optimizer goes from local Docker image to public web app.</p> <p>The post <a href="https://towardsdatascience.com/how-to...
 
 ## KDnuggets (data-analysis)
+- [10 Skills, Plugins, and MCP Servers to Supercharge Claude Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code)
+  - I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.
 - [Can AI Pass a Data Science Interview but Fail the Actual Job?](https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job)
   - We tested how AI handles clear questions and ambiguous business requests.
 - [See Inside an LLM: Visualize Mixture-of-Experts Routing with Python](https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python)
@@ -25,10 +27,10 @@ Updated: 2026-12-11 18:05 UTC
   - Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and...
 - [7 Real-Time AI Models for Natural Voice Conversations](https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations)
   - Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.
-- [Running a Sandboxed Coding Agent: A Practical Guide](https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide)
-  - How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.
 
 ## OpenAI News (ai)
+- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
+  - We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
 - [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
   - Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
 - [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
@@ -37,8 +39,6 @@ Updated: 2026-12-11 18:05 UTC
   - On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
 - [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information)
   - Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.
-- [Reconstructing molecular structures with AI](https://openai.com/index/reconstructing-molecular-structures-with-ai)
-  - OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.
 
 ## Google AI Blog (ai)
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
