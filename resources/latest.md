@@ -1,60 +1,60 @@
 # Latest Learning Resources
 
-Updated: 2026-12-14 17:19 UTC
+Updated: 2026-12-15 21:36 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [How to Fix Power BI Matrix Totals That Don't Match the Column Sums](https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/)
+  - <p>A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure.</p> <p>The post <a href=...
+- [I Built 20+ Pipelines in 3 Months With LLMs. Design Became the Hard Part](https://towardsdatascience.com/i-built-20-pipelines-in-3-months-with-llms-design-became-the-hard-part/)
+  - <p>How agents, data apps, and automation bots are pulling data scientists toward solution-architect work.</p> <p>The post <a href="https://towardsdatascience.com/i-built-20-pipe...
+- [Identical Correlation Matrices Hid a 32.6-Point MLP Accuracy Gap](https://towardsdatascience.com/identical-correlation-matrices-hid-a-326-point-mlp-accuracy-gap/)
+  - <p>Gaussian, XOR-like, Rings, Clusters, and Heavy-tailed data shared one Pearson matrix, yet an MLP hit 66.33% on Gaussian and 98.96% on XOR-like.</p> <p>The post <a href="https...
 - [Turn Company Knowledge Into an AI Advantage With a 5-Level Expertise Layer](https://towardsdatascience.com/turn-company-knowledge-into-an-ai-advantage-with-a-5-level-expertise-layer/)
   - <p>From documents to recorded judgment calls, five levels of company expertise built in three phases (encode, align, and compound), with a metric for each.</p> <p>The post <a hr...
 - [I Simulated a 1% AI Detector. 97.8% of Repeat False Flags Hit 12% of Writers](https://towardsdatascience.com/i-simulated-a-1-ai-detector-978-of-repeat-false-flags-hit-12-of-writers/)
   - <p>Using Turnitin's claimed 1% rate as a given, the simulation gave predictable writers a 69.5% chance of a false flag across 20 essays, versus 3.4% for others.</p> <p>The post ...
-- [A One-Day Calendar Shift Flipped the Best Forecast Rule for 3 of 5 Products](https://towardsdatascience.com/a-one-day-calendar-shift-flipped-the-best-forecast-rule-for-3-of-5-products/)
-  - <p>Three ways to forecast a two-day order's 90th percentile, scored with pinball loss on UCI Online Retail data, with Python to rerun the test.</p> <p>The post <a href="https://...
-- [DuckDB Scales vs. Athena v3 on 316 GB of TPC-DS Parquet, Tested](https://towardsdatascience.com/duckdb-scales-vs-athena-v3-on-316-gb-of-tpc-ds-parquet-tested/)
-  - <p>A reproducible PowerShell harness compares the DuckDB-powered Athena preview with Athena v3 on a dedicated 16-DPU reservation across 1,837 Parquet files.</p> <p>The post <a h...
-- [I Tested 40 Translation Systems. Local LLMs Kept Up Until the Hard Cases](https://towardsdatascience.com/i-tested-40-translation-systems-local-llms-kept-up-until-the-hard-cases/)
-  - <p>Which local model to run depends on memory: Gemma 4 31B IT for quality, MoE models for speed, and PLaMo 3 Translate or Hy-MT2 under 8 GiB.</p> <p>The post <a href="https://to...
 
 ## KDnuggets (data-analysis)
+- [Beyond None: Using Sentinel Values in Python the Right Way](https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way)
+  - three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.
+- [Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment](https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment)
+  - I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.
 - [7 Easy Steps to Set Up Automatic Code Reviews With Claude Code](https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code)
   - A step-by-step guide to setting up Claude Code GitHub Actions.
 - [5 Self-Hosted AI Agents You Can Run on Free Tiers](https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers)
   - Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and fr...
 - [10 Skills, Plugins, and MCP Servers to Supercharge Claude Code](https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code)
   - I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.
-- [Can AI Pass a Data Science Interview but Fail the Actual Job?](https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job)
-  - We tested how AI handles clear questions and ambiguous business requests.
-- [See Inside an LLM: Visualize Mixture-of-Experts Routing with Python](https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python)
-  - Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.
 
 ## OpenAI News (ai)
+- [The judgement bubble](https://openai.com/index/the-judgement-bubble)
+  - Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.
+- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)
+  - OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.
+- [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+  - Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
+- [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)
+  - Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.
 - [OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)
-  - Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.
-- [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
-  - We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-- [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security)
-  - Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.
-- [Investing in San Francisco](https://openai.com/index/investing-in-san-francisco-housing)
-  - OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.
-- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders)
-  - On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.
+  - Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.
 
 ## Google AI Blog (ai)
+- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
+  - a video showing the flow launch film
+- [How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)
+  - Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arr...
+- [How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)
+  - Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”
+- [3 things we learned from 60 million AI interactions](https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/)
+  - Text "AI & Economy ATLAS v2.0 2026" over a wireframe globe shape. At the top right is the Google G
 - [New updates to SynthID Detector](https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/)
   - <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp" />Google updates SynthID Detector to chec...
-- [Playground is expanding to more countries and languages around the world.](https://blog.google/innovation-and-ai/technology/ai/playground-expansion/)
-  - <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp" />Google Playground expands to 30+ new countries and 40+...
-- [Search Live adds new visual responses for your voice conversations.](https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/)
-  - <img src="https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp" />Google Search Live now delivers visual responses...
-- [Our work with the Farm Bureau to support U.S. farmers](https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/)
-  - A barn in a grass field
-- [Try your Google AI Ultra plan in eligible coding agents](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)
-  - Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Verce...
 
 ## Hugging Face Blog (llm)
-- [Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?](https://huggingface.co/blog/training-swarms-part-2)
-- [Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets](https://huggingface.co/blog/hf-s3ream)
-- [The Open Data Behind Nemotron Models](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)
-- [Training the next Olmo with Google Cloud TPUs](https://huggingface.co/blog/allenai/google-cloud-neurips)
-- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2)
+- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)
+- [Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm)
+- [Building Robust and Domain-Adapted Tabular Foundation Models](https://huggingface.co/blog/ibm-research/rad-tfm)
+- [Introducing Diffusers.js: local image, video and music generation in your browser](https://huggingface.co/blog/diffusersjs)
+- [Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB](https://huggingface.co/blog/phonon-small)
