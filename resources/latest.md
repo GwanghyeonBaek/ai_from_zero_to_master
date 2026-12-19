@@ -1,46 +1,48 @@
 # Latest Learning Resources
 
-Updated: 2026-12-18 08:10 UTC
+Updated: 2026-12-19 07:50 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/)
+  - <p>How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.</p> <p>The post <a href=...
+- [Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge](https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/)
+  - <p>Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.</p> <p>The post <a href="https://towardsdatas...
 - [Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/)
   - <p>A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.</p> <p>The post <a href=...
 - [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/)
   - <p>ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.</p> <p>The post <a href...
 - [5 Practices to Build an AI-Native Team, From RACE Prompts to Governance](https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/)
   - <p>For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.</p> <p>The post <a href...
-- [Data Science Has Split in Two: 3 Questions to Pick Your Side](https://towardsdatascience.com/data-science-has-split-in-two-3-questions-to-pick-your-side/)
-  - <p>SQL and A/B tests on one side, production Python and ML system design on the other, plus how to retarget your resume, LinkedIn, and interview prep.</p> <p>The post <a href="h...
-- [How to Fix Power BI Matrix Totals That Don't Match the Column Sums](https://towardsdatascience.com/how-to-fix-power-bi-matrix-totals-that-dont-match-the-column-sums/)
-  - <p>A limited many-to-many relationship leaves the total unfiltered; this walkthrough fixes it with Visual Totals or a SUMMARIZECOLUMNS and SUMX measure.</p> <p>The post <a href=...
 
 ## KDnuggets (data-analysis)
+- [The Data Scientist Who Never Built a Model](https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model)
+  - SQL, statistics, and clear metrics answer many business questions without machine learning.
+- [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict)
+  - The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders ...
 - [Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents](https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents)
   - Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you...
 - [This 27B AI Coding Model Is Smaller Than 6GB](https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb)
   - Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.
 - [Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models](https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models)
   - Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes u...
-- [7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)](https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them)
-  - Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in not...
-- [Beyond None: Using Sentinel Values in Python the Right Way](https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way)
-  - three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.
 
 ## OpenAI News (ai)
-- [Global post-election report](https://openai.com/index/global-post-election-report)
-  - <p>OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.</p>
-- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted)
-  - <p>Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.</p>
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw)
-  - <p>Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.</p>
-- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews)
-  - <p>Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.</p>
-- [The judgement bubble](https://openai.com/index/the-judgement-bubble)
-  - <p>Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.</p>
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
+  - <p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui)
+  - <p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2)
+  - <p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>
+- [How a small wealth firm puts ChatGPT, Codex, and dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+  - <p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>
+- [Qodo reviews code 1.5x as fast with 50% fewer tokens](https://openai.com/business/customer-stories/qodo)
+  - <p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>
 
 ## Google AI Blog (ai)
+- [Google’s 2026 year in review: Research breakthroughs for the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)
+  - Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.
 - [Introducing EmbeddingGemma for Biomedicine](https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/)
   - EmbeddingGemma for Biomedicine
 - [Try the new Google Finance app on iOS for real-time market data and instant insights.](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)
@@ -49,12 +51,10 @@ Updated: 2026-12-18 08:10 UTC
   - Scrolling collage of various artistic works
 - [Advancing frontier cyber defense with Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
   - Gemini Titanium logo on a metallic blue background
-- [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)
-  - a video showing the flow launch film
 
 ## Hugging Face Blog (llm)
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm)
 - [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2)
 - [Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness](https://huggingface.co/blog/mapping-evaluation-ecosystem)
-- [SmolSwarm: learning to collaborate through self-distillation](https://huggingface.co/blog/smolswarm)
