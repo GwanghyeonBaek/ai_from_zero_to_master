@@ -1,10 +1,12 @@
 # Latest Learning Resources
 
-Updated: 2026-12-19 07:50 UTC
+Updated: 2026-12-20 08:03 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%](https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/)
+  - <p>On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.</p> <p>The post <a hre...
 - [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/)
   - <p>How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.</p> <p>The post <a href=...
 - [Hybrid Text-to-SQL Evaluation: High Accuracy at a Lower Cost than an LLM Judge](https://towardsdatascience.com/hybrid-text-to-sql-evaluation-high-accuracy-for-lower-cost-than-an-llm-judge/)
@@ -13,10 +15,10 @@ Updated: 2026-12-19 07:50 UTC
   - <p>A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.</p> <p>The post <a href=...
 - [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/)
   - <p>ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.</p> <p>The post <a href...
-- [5 Practices to Build an AI-Native Team, From RACE Prompts to Governance](https://towardsdatascience.com/5-practices-to-build-an-ai-native-team-from-race-prompts-to-governance/)
-  - <p>For analytics leads whose teams have AI tools but uneven use: office hours, reusable prompts, and one rule, experiment quickly but scale deliberately.</p> <p>The post <a href...
 
 ## KDnuggets (data-analysis)
+- [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing)
+  - Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managin...
 - [The Data Scientist Who Never Built a Model](https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model)
   - SQL, statistics, and clear metrics answer many business questions without machine learning.
 - [Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict](https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict)
@@ -25,8 +27,6 @@ Updated: 2026-12-19 07:50 UTC
   - Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you...
 - [This 27B AI Coding Model Is Smaller Than 6GB](https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb)
   - Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.
-- [Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models](https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models)
-  - Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes u...
 
 ## OpenAI News (ai)
 - [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research)
