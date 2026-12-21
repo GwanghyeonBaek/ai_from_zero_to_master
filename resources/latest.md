@@ -1,10 +1,12 @@
 # Latest Learning Resources
 
-Updated: 2026-12-20 08:03 UTC
+Updated: 2026-12-21 08:50 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Inverse Problem Identifiability, Explained Through Constraint Sets](https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/)
+  - <p>A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.</p> <p>The post <a href="https://tow...
 - [10x More Data Cut a Simulated AI Hallucination Floor by Just 34% to 54%](https://towardsdatascience.com/10x-more-data-cut-a-simulated-ai-hallucination-floor-by-just-34-to-54/)
   - <p>On a simulated birthday-recall test, standard 0/1 grading scored both near 90%, while a -1 penalty for wrong answers ranked the abstaining model first.</p> <p>The post <a hre...
 - [Protecting Your AI Crown Jewels: 3 Defense Principles](https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/)
@@ -13,8 +15,6 @@ Updated: 2026-12-20 08:03 UTC
   - <p>Table alignment, claim linking, and a decision model checklist improve judge reliability on multi-step text-to-SQL agent traces.</p> <p>The post <a href="https://towardsdatas...
 - [Freehand vs. Codex: The $25-Per-Failure Break-Even for Agent Harnesses](https://towardsdatascience.com/freehand-vs-codex-the-25-per-failure-break-even-for-agent-harnesses/)
   - <p>A December 2026 arXiv paper found Freehand cut cost per task 49.2% across 11 frontier comparisons, but on GPT-6 Sol it passed 5.7 fewer jobs per 100.</p> <p>The post <a href=...
-- [Why Untrained Neural Networks Favor One Class Even on Balanced Data](https://towardsdatascience.com/why-untrained-neural-networks-favor-one-class-even-on-balanced-data/)
-  - <p>ReLU, max pooling, and norm placement set how biased a fresh model is, and the edge-of-chaos initializations that train best sit inside biased phases.</p> <p>The post <a href...
 
 ## KDnuggets (data-analysis)
 - [You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing](https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing)
