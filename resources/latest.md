@@ -1,44 +1,44 @@
 # Latest Learning Resources
 
-Updated: 2026-12-23 08:44 UTC
+Updated: 2026-12-24 08:47 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/)
+  - <p>A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.</p> <p>The post <a href="ht...
+- [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/)
+  - <p>Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables...
 - [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)
   - <p>Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms.</p> <p>The post <a href="https...
 - [How to Pause a LangGraph Agent for Human Approval and Resume It After a Shutdown](https://towardsdatascience.com/how-to-pause-a-langgraph-agent-for-human-approval-and-resume-it-after-a-shutdown/)
   - <p>With interrupt(), SqliteSaver, and a FastAPI review page, the gate catches a gpt-4.1-mini draft that promised an unapproved $49 shipping refund.</p> <p>The post <a href="http...
 - [Turn the SDLC Into a Loop for Agents That Build and Become Software](https://towardsdatascience.com/turn-the-sdlc-into-a-loop-for-agents-that-build-and-become-software/)
   - <p>Engineers set policy, operational agents triage and propose fixes, and only deterministic checks, lineage, and real outcomes count as verification.</p> <p>The post <a href="h...
-- [OLS vs. Bottom-Up Forecast Reconciliation: Weights Decide Who Wins](https://towardsdatascience.com/ols-vs-bottom-up-forecast-reconciliation-weights-decide-who-wins/)
-  - <p>In a 10,000-run simulation, plain OLS wins when all models are equally good, while backtest-based weights beat bottom-up on all eight series.</p> <p>The post <a href="https:/...
-- [Inverse Problem Identifiability, Explained Through Constraint Sets](https://towardsdatascience.com/inverse-problem-identifiability-explained-through-constraint-sets/)
-  - <p>A Hessian determinant test for local identifiability, plus a two-parameter toy model where the intersection angle sets loss conditioning.</p> <p>The post <a href="https://tow...
 
 ## KDnuggets (data-analysis)
+- [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer)
+  - Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.
+- [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs)
+  - Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.
 - [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation)
   - Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their b...
 - [Guardio vs Bitdefender: Browser Protection or Full Suite](https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite)
   - Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.
 - [Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio](https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio)
   - Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed ...
-- [7 Free Courses to Learn AI Engineering Over the Holiday Break](https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break)
-  - Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over...
-- [AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?](https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready)
-  - Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically ag...
 
 ## OpenAI News (ai)
+- [Animating worlds](https://openai.com/index/animating-worlds)
+  - <p>A deeper preview of how artists can use AI to create and refine fully editable animations.</p>
+- [A Sonnet for Another Machine](https://openai.com/index/surprising-agent-behavior-in-eim1)
+  - <p>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p>
 - [The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra](https://openai.com/index/chatgpt-financial-services-updates)
   - <p>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial da...
 - [An update on OpenAI’s approach to safety cases](https://openai.com/index/openai-safety-cases-update)
   - <p>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p>
 - [Opening an OpenAI Office in Canada](https://openai.com/index/opening-an-openai-office-in-canada)
   - <p>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p>
-- [Introducing OpenAI Voyager](https://openai.com/index/voyager)
-  - <p>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impos...
-- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)
-  - <p>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p>
 
 ## Google AI Blog (ai)
 - [70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)
