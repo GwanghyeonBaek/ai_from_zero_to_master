@@ -1,20 +1,20 @@
 # Latest Learning Resources
 
-Updated: 2026-12-25 08:57 UTC
+Updated: 2026-12-26 08:36 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
-- [I Spent 2026 Evaluating 39 OCR Engines on 6 Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/)
-  - <p>How Gemini, Claude, Qwen, Mistral, Textract, and others compare on text, tables, schema, geometry, and price</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2...
+- [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/)
+  - <p>Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.</p> <p>The post <a href="htt...
+- [I Spent 2026 Evaluating 39 Engines for OCR](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/)
+  - <p>Comparing Claude, Mistral, Qwen, Textract and others on text, tables, schema, geometry, and price</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2026-evaluat...
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/)
   - <p>A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.</p> <p>The post <a href="https://towardsdatasc...
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/)
   - <p>A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.</p> <p>The post <a href="ht...
 - [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/)
   - <p>Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables...
-- [5 Spark 4.3 Features You Can Use Now, From ASOF JOIN to ZIP Reads](https://towardsdatascience.com/5-spark-43-features-you-can-use-now-from-asof-join-to-zip-reads/)
-  - <p>Each feature comes with runnable PySpark code on Windows, plus a timing test where single-task execution took a median 51.5 ms against 92.9 ms.</p> <p>The post <a href="https...
 
 ## KDnuggets (data-analysis)
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models)
