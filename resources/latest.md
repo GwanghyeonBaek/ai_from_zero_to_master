@@ -1,22 +1,24 @@
 # Latest Learning Resources
 
-Updated: 2026-12-26 08:36 UTC
+Updated: 2026-12-27 08:46 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/)
+  - <p>How you can build a skill in Claude to set up a consistent design for all your dashboards</p> <p>The post <a href="https://towardsdatascience.com/teaching-claude-my-dashboard...
 - [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/)
   - <p>Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.</p> <p>The post <a href="htt...
-- [I Spent 2026 Evaluating 39 Engines for OCR](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/)
-  - <p>Comparing Claude, Mistral, Qwen, Textract and others on text, tables, schema, geometry, and price</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2026-evaluat...
+- [I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/)
+  - <p>Let's see which wins on text extraction, tables, markdown, schema, geometry, latency and price</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2026-evaluating...
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/)
   - <p>A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.</p> <p>The post <a href="https://towardsdatasc...
 - [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/)
   - <p>A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.</p> <p>The post <a href="ht...
-- [7 Steps to AI-Ready Production Tables, From Data Catalog to Evals](https://towardsdatascience.com/7-steps-to-ai-ready-production-tables-from-data-catalog-to-evals/)
-  - <p>Only 8.4% of survey respondents call their data production-ready—definitely not ready for AI. Here is how data teams add the context and guardrails required to prepare tables...
 
 ## KDnuggets (data-analysis)
+- [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027)
+  - Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.
 - [5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)](https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models)
   - What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try ...
 - [The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer](https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer)
@@ -25,8 +27,6 @@ Updated: 2026-12-26 08:36 UTC
   - Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.
 - [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation)
   - Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their b...
-- [Guardio vs Bitdefender: Browser Protection or Full Suite](https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite)
-  - Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.
 
 ## OpenAI News (ai)
 - [Animating worlds](https://openai.com/index/animating-worlds)
