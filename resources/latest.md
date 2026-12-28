@@ -1,20 +1,20 @@
 # Latest Learning Resources
 
-Updated: 2026-12-27 08:46 UTC
+Updated: 2026-12-28 09:45 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox](https://towardsdatascience.com/prompt-injection-detectors-in-practice-testing-three-models-on-a-support-inbox/)
+  - <p>A practical comparison of three open-source detectors and a local LLM, based on 79 emails to a made-up customer support inbox. And why the polite attacks are the ones that ge...
 - [Teaching Claude My Dashboard Style With One Reusable Skill](https://towardsdatascience.com/teaching-claude-my-dashboard-style-with-one-reusable-skill/)
   - <p>How you can build a skill in Claude to set up a consistent design for all your dashboards</p> <p>The post <a href="https://towardsdatascience.com/teaching-claude-my-dashboard...
 - [4 Design Choices Behind Our Claude Code Agent That Edits YouTube Shorts](https://towardsdatascience.com/4-design-choices-behind-our-claude-code-agent-that-edits-youtube-shorts/)
   - <p>Skills as commands, plain files as memory, a graph for cross-file questions, and a shot review page, drawn from 634 lessons and shared on GitHub.</p> <p>The post <a href="htt...
 - [I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks](https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-on-6-tasks/)
-  - <p>Let's see which wins on text extraction, tables, markdown, schema, geometry, latency and price</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2026-evaluating...
+  - <p>Benchmarking Claude, Mistral, Qwen, Textract and others on 93 messy documents</p> <p>The post <a href="https://towardsdatascience.com/i-spent-2026-evaluating-39-ocr-engines-o...
 - [I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.](https://towardsdatascience.com/i-trained-my-mujoco-robot-once-five-seeds-showed-mixed-floors-won-by-30/)
   - <p>A seed bug, a MuJoCo friction rule, and 4,500 test tries on a laptop show why one RL run can bury a method that actually works.</p> <p>The post <a href="https://towardsdatasc...
-- [How to Share Claude Dashboards With Row-Level Security on Google Cloud](https://towardsdatascience.com/how-to-share-claude-dashboards-with-row-level-security-on-google-cloud/)
-  - <p>A starter kit with three Claude skills, a permission table, and IAM conditions gives each viewer a private page containing only their own numbers.</p> <p>The post <a href="ht...
 
 ## KDnuggets (data-analysis)
 - [12 New Python Libraries You Need to Try in 2027](https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027)
@@ -25,8 +25,8 @@ Updated: 2026-12-27 08:46 UTC
   - Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.
 - [Top 6 Python Libraries for Structured LLM Outputs](https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs)
   - Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.
-- [AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples](https://www.kdnuggets.com/abacus-ai-for-business-automation)
-  - Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their b...
+- [AI for Business Automation: Build and Run a Company With AI Agents](https://www.kdnuggets.com/abacus-ai-for-business-automation)
+  - AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send invoices with real examples ...
 
 ## OpenAI News (ai)
 - [Animating worlds](https://openai.com/index/animating-worlds)
