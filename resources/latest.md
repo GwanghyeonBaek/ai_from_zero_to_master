@@ -1,10 +1,12 @@
 # Latest Learning Resources
 
-Updated: 2027-01-01 09:43 UTC
+Updated: 2027-01-02 09:04 UTC
 
 자동 수집된 최신 자료입니다.
 
 ## Towards Data Science (data-analysis)
+- [3 Claude Skills Every Data Scientist Needs in 2027](https://towardsdatascience.com/3-claude-skills-every-data-scientist-needs-in-2027/)
+  - <p>A CLAUDE.md data dictionary, 100 hand-labeled comments scored on precision and recall, and a fresh-session review that hunts for leakage and bad splits.</p> <p>The post <a hr...
 - [Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs](https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/)
   - <p>Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.</p> <p>The post <a href...
 - [LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861](https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/)
@@ -13,8 +15,6 @@ Updated: 2027-01-01 09:43 UTC
   - <p>A visual derivation, from simple 2x2 transformations to the eigenvector that gives you the homography matrix</p> <p>The post <a href="https://towardsdatascience.com/affine-tr...
 - [A Grid Prompt Made Gemini Storyboard Shots 1.57x More Distinct](https://towardsdatascience.com/a-grid-prompt-made-gemini-storyboard-shots-157x-more-distinct/)
   - <p>Testing a storyboard product at three layers — the model, the task, and the agent — exposed retries that hid a 57% first-draw failure rate.</p> <p>The post <a href="https://t...
-- [Estimating the True Quality of Your AI Application With an Imperfect LLM Judge](https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/)
-  - <p>How to account for LLM judge errors and uncertainty when measuring product quality</p> <p>The post <a href="https://towardsdatascience.com/estimating-the-true-quality-of-your...
 
 ## KDnuggets (data-analysis)
 - [Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026](https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026)
